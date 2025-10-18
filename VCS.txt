@@ -1,0 +1,43 @@
+Goals
+	--Backup and restore
+	--synchronization
+	--undo
+	--track changes and ownership
+	--sandboxing(isolated system / something we are not sure)
+	--branching
+
+--Lock-modify-unlock-starategy
+	--Alice  -- song.text --- BOB
+	--Alice locked the song.txt
+	--Alice commit changes and pushes to		--Alice unlock it
+	--Bob Updates his local copy
+	--Now Bob will takes the lock and update the song.txt
+	--unlocked by bob
+
+--Copy-modify-merge strategy
+	--Alice --- song.txt --- BOB
+	--When alice pushes to server version is checked if same server accepts
+	--after the bob pushes that will give conflict now bob have to pull first
+
+
+--Types of VCS
+	--Centralized(User has only files to change)
+	--distributed(User also have copy of server)
+
+--create a github repo and clone it
+	--git clone git@github.com:Ganesh-PC018
+	--git remove -v
+	--git status (untracked files)
+	--git add . (tracked files)
+	--git reset HEAD <file> --> to unstage this
+	--git commit -m "add first 2 lines in the song"
+	--git log
+	--git pull from remote repo
+		--to synchronize with the GITHUB will use FETCH
+		--to MERGE we will use Git MERGE command
+	--Combine both Fetch+Merge == PULL
+
+
+--Git GUI and GITK
+	-- Now we have reschan and changes the stage
+	-- lets se what changes
